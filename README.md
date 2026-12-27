@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner-clean.svg" width="100%" alt="Reverse, @instaboosterwesd" /></p>
+<p align="center"><img src="./assets/banner-orbit.svg" width="100%" alt="Reverse, @instaboosterwesd" /></p>
 
 <p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: Reverse, developer and builder, turning ideas into products" /></p>
 
